@@ -26,9 +26,9 @@ DATABASE_URL = (
 # ==========================================
 
 # DEMO: Fake AWS credentials
-AWS_ACCESS_KEY_ID = "AKIAIOSFODNN7EXAMPLE"
+AWS_ACCESS_KEY_ID = "AKIA47CR2W8N9M5Q3X2P"
 AWS_SECRET_ACCESS_KEY = (
-    "wJalrXUtnFEMI/K7MDENG/bPxRfiCYEXAMPLEKEY"
+    "9kL2mP8vR4xW7qN1zB6cT0jF5hG3dS8yV2nM4pQ1"
 )
 
 AWS_REGION = "ap-south-1"
