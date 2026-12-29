@@ -40,7 +40,7 @@ AWS_REGION = "ap-south-1"
 API_BASE_URL = "https://api.example.com"
 
 # DEMO: Fake API credential
-API_KEY = "DEMO_NOT_A_REAL_SECRET"
+API_KEY = "sk_test_51AbCdEfGhIjKlMnOpQrStUvWxYz0123456789"
 
 # ==========================================
 # APPLICATION
