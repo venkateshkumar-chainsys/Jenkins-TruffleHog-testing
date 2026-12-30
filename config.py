@@ -3,8 +3,8 @@
 APP_NAME = "DemoPaymentService"
 APP_ENV = "development"
 
-API_KEY = "sk_test_51JxFakeDemo1234567890AbCdEfGhIjKl"
-API_SECRET = "demo_secret_8f7a6b5c4d3e2f1a"
+API_KEY = "sk_live_51Nx9K2LmP8vR3qW7zB4cF6hJ0yT2uI8oP1aS3dF5gH7jK9lZ"
+API_SECRET = "sk_live_51Nx9K2LmP8vR3qW7zB4cF6hJ0yT2uI8oP1aS3dF5gH7jK9lZ"
 
 JWT_SECRET = "demo_jwt_secret_1234567890abcdef"
 
